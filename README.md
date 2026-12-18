@@ -1,37 +1,37 @@
-# Mini-projet de machine learning
+# Machine learning mini-project
 
-Clustering, classification et régression sur deux petits jeux de données. Mini-projet de l'atelier de machine learning du master Data Science (Faculté des Sciences de Bizerte, Université de Carthage), par Adel Sidi M'Hamed.
+Clustering, classification and regression on two small datasets. Mini-project for the machine learning workshop of the Data Science master's program (Faculty of Sciences of Bizerte, University of Carthage), by Adel Sidi M'Hamed.
 
-## 1. Clustering de véhicules (Weka)
+## 1. Vehicle clustering (Weka)
 
-K-means et classification hiérarchique. La méthode du coude donne 7 groupes avec une initialisation aléatoire et 5 avec k-means++, dont les résultats sont plus stables. Détails dans le [rapport](docs/rapport.pdf).
+K-means and hierarchical clustering. The elbow method gives 7 clusters with random initialization and 5 with k-means++, whose results are more stable. Details in the [report](docs/rapport.pdf) (in French).
 
-## 2. Classification du prix des véhicules
+## 2. Vehicle price classification
 
-Prédire si le prix est bas ou élevé à partir de 6 caractéristiques (58 véhicules, dont 18 pour le test).
+Predicting whether the price is low or high from 6 features (58 vehicles, 18 of them for testing).
 
-| Modèle | Exactitude (test) |
+| Model | Accuracy (test) |
 |---|---|
-| KNN (k = 2) | 100 % |
-| Arbre de décision | 100 % |
-| Random Forest | 100 % |
-| Perceptron | 100 % |
-| Régression logistique | 89 % |
-| Naïve Bayes | 89 % |
-| AdaBoost | 89 % |
-| SVM | 78 % |
+| KNN (k = 2) | 100% |
+| Decision tree | 100% |
+| Random forest | 100% |
+| Perceptron | 100% |
+| Logistic regression | 89% |
+| Naive Bayes | 89% |
+| AdaBoost | 89% |
+| SVM | 78% |
 
-Avec 18 véhicules de test, une seule erreur fait perdre 5,6 points : ces scores sont indicatifs. En validation croisée, le KNN atteint 95 %.
+With 18 test vehicles, a single error costs 5.6 points: these scores are only indicative. With cross-validation, KNN reaches 95%.
 
-## 3. Régression : prix des appartements en Tunisie
+## 3. Regression: apartment prices in Tunisia
 
-Régression linéaire sur 92 annonces, selon la surface et le nombre de chambres. R² = 0,76, mesuré sur les données d'entraînement.
+Linear regression on 92 listings, based on area and number of bedrooms. R² = 0.76, measured on the training data.
 
-![Plan de régression](docs/regression.png)
+![Regression plane](docs/regression.png)
 
-## Contenu
+## Contents
 
-- `Classification.html` et `Regression.html` : notebooks exportés, à télécharger puis à ouvrir dans un navigateur
-- `docs/rapport.pdf` : rapport complet
+- `Classification.html` and `Regression.html`: exported notebooks, to download and open in a browser
+- `docs/rapport.pdf`: full report (in French)
 
-Les fichiers de données ne sont pas inclus.
+The data files are not included.
